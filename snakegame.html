@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Snake Game</title>
+  <link rel="stylesheet" href="snakegame.css">
+</head>
+<body>
+
+  <h1>🐍 Snake Game</h1>
+
+  <div class="hud">
+    Score: <span id="score">0</span>
+    Level: <span id="level">1</span>
+    High Score: <span id="highScore">0</span>
+    <button id="muteBtn" onclick="toggleMute()">🔊 Sound</button>
+  </div>
+
+  <!-- FIXED CANVAS SIZE -->
+  <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+  <!-- AUDIO -->
+  <audio id="eatSound" src="eat-323883.mp3"></audio>
+  <audio id="gameOverSound" src="game-over-417465.mp3"></audio>
+
+  <!-- GAME OVER SCREEN -->
+  <div id="gameOverScreen" class="hidden">
+    <h2>Game Over</h2>
+    <p>Final Score: <span id="finalScore"></span></p>
+    <button onclick="restartGame()">Restart</button>
+  </div>
+
+  <script src="snakegame.js"></script>
+</body>
+</html>
